@@ -21,3 +21,7 @@ Across the three architectures, **LSTM** achieves stronger overall performance f
 
 ## Author
 Soumili Chakraborty
+
+## Mentor
+* **Mentor:** Koustab Ghosh
+*
